@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020"><title>ABOoD MikroTik Manager</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">A</div><div><b>ABOoD</b><small>MIKROTIK MANAGER</small></div></div>
+  <div class="nav-label">القائمة الرئيسية</div>
+  <button class="nav active" data-page="overview">◈ <span>نظرة عامة</span></button>
+  <button class="nav" data-page="interfaces">⌁ <span>الواجهات والإنترنت</span></button>
+  <button class="nav" data-page="routing">⇄ <span>التوجيه و PCC</span></button>
+  <button class="nav" data-page="clients">♙ <span>المشتركون</span></button>
+  <button class="nav" data-page="firewall">⬡ <span>الحماية والجدار الناري</span></button>
+  <button class="nav" data-page="assistant">✧ <span>المساعد الذكي</span></button>
+  <div class="side-bottom"><span class="dot"></span> وضع التصميم التجريبي<small>الاتصال الحي غير مفعّل بعد</small></div>
+</aside>
+<main>
+<header><button class="menu" id="menu">☰</button><div><div class="eyebrow">NETWORK CONTROL CENTER</div><h1 id="pageTitle">نظرة عامة</h1></div><div class="header-actions"><span class="pill"><i></i> واجهة تجريبية</span><button class="lang" id="lang">EN</button></div></header>
+<section class="content">
+<div class="notice"><b>تنبيه:</b> هذه نسخة واجهة أولية ببيانات توضيحية؛ لم يتم الاتصال بالراوتر بعد، ولن تنفّذ أي تغييرات على إعداداته.</div>
+<div class="page" id="overview">
+  <div class="welcome"><div><div class="eyebrow">WELCOME BACK</div><h2>مركز إدارة الشبكة</h2><p>نظرة سريعة على أداء MikroTik hEX وحالة خدمات الشبكة.</p></div><div class="router-chip"><span class="dot"></span><div><b>MikroTik hEX</b><small>RouterOS 7.x · Demo</small></div></div></div>
+  <div class="stats">
+    <article class="stat"><span>استخدام المعالج</span><strong>1%</strong><small class="good">● أداء طبيعي</small><div class="bar"><i style="width:1%"></i></div></article>
+    <article class="stat"><span>الذاكرة المتاحة</span><strong>183 <em>MiB</em></strong><small>من أصل 256 MiB</small><div class="bar"><i style="width:71%"></i></div></article>
+    <article class="stat"><span>المشتركون النشطون</span><strong>—</strong><small>بانتظار الاتصال</small><div class="bar"><i style="width:0%"></i></div></article>
+    <article class="stat"><span>حالة الإنترنت</span><strong class="amber">غير معروف</strong><small>بانتظار قراءة الواجهات</small><div class="bar"><i style="width:0%"></i></div></article>
+  </div>
+  <div class="grid2">
+    <article class="panel"><div class="panel-head"><div><h3>حالة منافذ الشبكة</h3><small>Interfaces overview</small></div><span class="tag">Demo</span></div>
+    <div class="interface-list"><div><b>ether1</b><span>WAN 1</span><em class="muted">بانتظار البيانات</em></div><div><b>ether2</b><span>LAN</span><em class="muted">بانتظار البيانات</em></div><div><b>ether3</b><span>الشركة</span><em class="muted">بانتظار البيانات</em></div><div><b>ether4</b><span>WAN / PPPoE</span><em class="muted">بانتظار البيانات</em></div><div><b>ether5</b><span>البيت</span><em class="muted">بانتظار البيانات</em></div></div></article>
+    <article class="panel"><div class="panel-head"><div><h3>مركز التنبيهات</h3><small>Network alerts</small></div><span class="tag">0 live</span></div><div class="empty"><div class="empty-icon">✧</div><b>بانتظار الاتصال بالراوتر</b><p>ستظهر هنا التنبيهات والأعطال بعد تفعيل مصدر البيانات.</p></div></article>
+  </div>
+  <article class="panel"><div class="panel-head"><div><h3>معلومات الجهاز</h3><small>Router resources</small></div></div><div class="details"><div><small>الجهاز</small><b>hEX (RB750Gr3)</b></div><div><small>RouterOS</small><b>7.24.5 Stable</b></div><div><small>المعالج</small><b>4 × 880 MHz</b></div><div><small>التخزين الكلي</small><b>16 MiB</b></div></div></article>
+</div>
+<div class="page hidden" id="interfaces"><article class="panel"><h3>الواجهات والإنترنت</h3><p class="muted">ستظهر سرعة الرفع والتنزيل، حالة Link، عناوين IP، وأخطاء كل منفذ بعد ربط مصدر البيانات.</p><div class="empty"><div class="empty-icon">⌁</div><b>لا توجد بيانات مباشرة</b><p>لم يتم إجراء أي اتصال بالراوتر في هذه النسخة.</p></div></article></div>
+<div class="page hidden" id="routing"><article class="panel"><h3>التوجيه و PCC</h3><p class="muted">مراجعة جداول التوجيه، قواعد Mangle، توزيع الاتصالات، والبوابات الافتراضية.</p><div class="empty"><div class="empty-icon">⇄</div><b>بانتظار قراءة إعدادات التوجيه</b><p>لن يتم تعديل أي قاعدة تلقائيًا.</p></div></article></div>
+<div class="page hidden" id="clients"><article class="panel"><h3>المشتركون</h3><div class="details"><div><small>PPPoE Active</small><b>—</b></div><div><small>Hotspot Active</small><b>—</b></div><div><small>Profiles</small><b>—</b></div><div><small>Sessions</small><b>—</b></div></div><div class="empty"><div class="empty-icon">♙</div><b>بيانات المشتركين غير متصلة</b><p>لا تُدخل بيانات المشتركين الحساسة في هذه الواجهة التجريبية.</p></div></article></div>
+<div class="page hidden" id="firewall"><article class="panel"><h3>الحماية والجدار الناري</h3><p class="muted">عرض Filter وNAT وMangle والخدمات المفعّلة ومراجعة مخاطر الوصول.</p><div class="empty"><div class="empty-icon">⬡</div><b>بانتظار بيانات Firewall</b><p>أي تغيير أمني سيحتاج موافقة صريحة ومراجعة قبل التنفيذ.</p></div></article></div>
+<div class="page hidden" id="assistant"><article class="panel assistant"><div class="ai-head"><div class="ai-icon">✧</div><div><h3>ABOoD AI</h3><small>مساعد تحليل الشبكات</small></div><span class="tag">غير متصل</span></div><div class="chat" id="chat"><div class="bubble bot">أهلًا! أستطيع مساعدتك في تحليل إعدادات MikroTik وشرح مشاكل PCC وWAN وPPPoE. في هذه النسخة لا أملك اتصالًا حيًا بالراوتر بعد.</div></div><form id="ask"><input id="question" placeholder="اكتب سؤالك عن الشبكة..." autocomplete="off"><button>إرسال</button></form><small class="muted">لن تُرسل بيانات إلى أي خدمة ذكاء اصطناعي في هذه النسخة.</small></article></div>
+</section><footer>ABOoD MikroTik Manager <span>·</span> Prototype 0.1 <span>·</span> Built for iPhone</footer>
+</main></div><script src="app.js"></script></body></html>
